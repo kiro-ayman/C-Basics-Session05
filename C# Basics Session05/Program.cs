@@ -28,9 +28,15 @@
             #endregion
 
             #region Q 5
-            Book b1 = new Book();
-            b1.BookGenre = Genre.Science;
-            Console.WriteLine((int)b1.BookGenre);
+            //Book b1 = new Book();
+            //b1.BookGenre = Genre.Science;
+            //Console.WriteLine((int)b1.BookGenre);
+            #endregion
+
+            #region Q 6
+            int genreNumber = 1;
+            Genre genre = (Genre)genreNumber;
+            Console.WriteLine(genre);
             #endregion
 
         }
