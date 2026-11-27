@@ -34,9 +34,14 @@
             #endregion
 
             #region Q 6
-            int genreNumber = 1;
-            Genre genre = (Genre)genreNumber;
-            Console.WriteLine(genre);
+            //int genreNumber = 1;
+            //Genre genre = (Genre)genreNumber;
+            //Console.WriteLine(genre);
+            #endregion
+
+            #region Q 7
+            Genre genre = Genre.Fiction;
+            Console.WriteLine(genre.ToString());
             #endregion
 
         }
