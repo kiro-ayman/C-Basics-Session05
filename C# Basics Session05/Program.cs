@@ -15,9 +15,15 @@
             #endregion
 
             #region Q 3
+            //Book b1 = new Book();
+            //b1.Title = "C#";
+            //Console.WriteLine(b1.Title);
+            #endregion
+
+            #region Q 4
             Book b1 = new Book();
-            b1.Title = "C#";
-            Console.WriteLine(b1.Title);
+            b1.BookGenre = Genre.Science;
+            Console.WriteLine(b1.BookGenre);
             #endregion
 
         }

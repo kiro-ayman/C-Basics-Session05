@@ -10,5 +10,7 @@ namespace C__Basics_Session05
         internal int copiesInStock = 5;
 
         public string Title;
+
+        public Genre BookGenre;
     }
 }
