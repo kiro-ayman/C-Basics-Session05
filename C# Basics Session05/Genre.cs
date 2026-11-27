@@ -6,8 +6,8 @@ namespace C__Basics_Session05
 {
     internal enum Genre
     {
-         Fiction,
-         NonFiction,
-         Science
+         Fiction=1,
+         NonFiction=2,
+         Science=3  
     }
 }

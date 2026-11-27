@@ -44,10 +44,23 @@
             //Console.WriteLine(genre.ToString());
             #endregion
 
-            #region Q 8
-            string genreText = "Science";
-            Genre genre = Enum.Parse<Genre>(genreText);
-            Console.WriteLine(genre);
+            //#region Q 8
+            //string genreText = "Science";
+            //Genre genre = Enum.Parse<Genre>(genreText);
+            //Console.WriteLine(genre);
+            //#endregion
+
+            #region Q 9
+            string genreText = "Mystery";
+            bool isParsed = Enum.TryParse<Genre>(genreText, out Genre parsedGenre);
+            if (isParsed)
+            {
+                Console.WriteLine(parsedGenre);
+            }
+            else
+            {
+                Console.WriteLine("Unknown Genre");
+            }
             #endregion
 
         }
