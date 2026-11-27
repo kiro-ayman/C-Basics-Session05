@@ -8,5 +8,7 @@ namespace C__Basics_Session05
     {
         private string Password="secret";
         internal int copiesInStock = 5;
+
+        public string Title;
     }
 }

@@ -10,8 +10,14 @@
             #endregion
 
             #region question 2
-             Book b1 = new Book();
-            Console.WriteLine(b1.copiesInStock);//it will print because internal give access to all in same project 
+            // Book b1 = new Book();
+            //Console.WriteLine(b1.copiesInStock);//it will print because internal give access to all in same project 
+            #endregion
+
+            #region Q 3
+            Book b1 = new Book();
+            b1.Title = "C#";
+            Console.WriteLine(b1.Title);
             #endregion
 
         }
