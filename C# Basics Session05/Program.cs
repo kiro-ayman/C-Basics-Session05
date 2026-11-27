@@ -4,7 +4,11 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            #region question 1
+            Book b1 = new Book();
+           Console.WriteLine(b1.Password); // cant access because its private so it will give error you can access it inside the class only
+            #endregion
+
         }
     }
 }
